@@ -96,7 +96,8 @@ Recommended Vercel settings:
 - Root directory: this `normal` project directory
 - Install command: `npm install`
 - Build command: `npm run build`
+- Output directory: leave empty
 
-## Notes
+TanStack Start deploys through Nitro. During Vercel builds, Nitro detects the Vercel environment and generates `.vercel/output` automatically.
 
-This is the standard portfolio version. The separate `3d` portfolio is a different interactive experience and is not required for this project to run.
+

@@ -3,6 +3,7 @@ dist
 .tanstack
 .wrangler
 .output
+.vercel
 .vinxi
 npm-debug.log*
 *.local
